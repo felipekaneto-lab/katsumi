@@ -1,2 +1,2 @@
 # katsumi
-gosto de java e consigo aprender phiton pq ja vi antes
+gosto de java e ja fiz progamação antes
